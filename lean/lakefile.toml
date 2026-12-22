@@ -1,0 +1,16 @@
+name = "bhw"
+version = "0.1.0"
+defaultTargets = ["BHW"]
+allowNonModules = true
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.0-rc2"
+
+[[lean_lib]]
+name = "BHW"

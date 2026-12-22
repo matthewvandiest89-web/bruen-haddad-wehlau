@@ -1,0 +1,5 @@
+BHW.bhw : ∀ (k : ℕ),
+  4 ≤ k →
+    BHW.tau k = 2 ^ (k - 4) ∧
+      ∀ (S : Finset (BHW.V k)), BHW.IsCap S → (BHW.t S = 2 ^ (k - 4) ↔ ∃ g, S = Finset.image (⇑g) (BHW.clebschBlowup k))
+'BHW.bhw' depends on axioms: [propext, Classical.choice, Quot.sound]
