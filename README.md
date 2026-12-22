@@ -13,7 +13,8 @@ This was conjectured in 1997 by A. A. Bruen, L. Haddad and D. L. Wehlau, who pro
 
 **Paper and archive.** [doi:10.5281/zenodo.25528439](https://doi.org/10.5281/zenodo.25528439)
 
-**Status.** The theorem is fully formalised in Lean 4 and also checked by the independent kernel `nanoda`. The paper has not yet been peer reviewed.
+**Status.** The theorem is fully formalised in Lean 4 and also checked by the independent kernel `nanoda`. The paper
+has not yet been peer reviewed.
 
 ## Contents
 
@@ -25,7 +26,7 @@ This was conjectured in 1997 by A. A. Bruen, L. Haddad and D. L. Wehlau, who pro
   sets. Run `gcc -O2 -o partition_k4 checks/partition_k4.c && ./partition_k4`.
 
 The separate computations of τ(7) = 8 and τ(8) = 16 mentioned in the paper are in the files
-`small-dimensions-1.tar.xz` and `small-dimensions-2.tar.xz` of the Zenodo archive. They are extra confirmation; the proof
+`small-dimensions-1.tar.xz` to `small-dimensions-3.tar.xz` of the Zenodo archive. They are extra confirmation; the proof
 does not use them.
 
 Section 5 of the paper is not formalised, and its check for k = 4 is not part of the proof.
